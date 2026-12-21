@@ -2,6 +2,15 @@
 
 Runnable **Python**, **Node.js**, **cURL**, and **n8n** starters for the 8 deterministic Kai Micro-API suites on RapidAPI. Zero external LLM dependencies, sub-500ms responses (and `<10ms` on Cloudflare Edge APIs), and strict JSON schemas.
 
+**Live Developer Portal**: https://kai-docs.kai-apis.workers.dev
+
+## Live RapidAPI Hub Listings
+
+- [Edge SVG Charts, Sparklines & KPI Badges](https://rapidapi.com/MateiDeSaintLeger/api/edge-svg-charts-sparklines-kpi-badges-api)
+- [AI Agent Tool-Schema & MCP Validator](https://rapidapi.com/MateiDeSaintLeger/api/ai-agent-tool-schema-mcp-validator-api)
+- [SQL Security Guard & Dialect Transpiler](https://rapidapi.com/MateiDeSaintLeger/api/sql-security-guard-dialect-transpiler)
+- [LLM Prompt Injection Firewall & Token Optimizer](https://rapidapi.com/MateiDeSaintLeger/api/llm-prompt-injection-firewall-token-cost-optimizer)
+
 ## API Suites Catalog
 
 | Suite | Runtime | Key Endpoints | Primary Use Case |
