@@ -1,0 +1,42 @@
+{
+  "name": "Kai API - SVG KPI Card",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "manual-trigger-2",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://svg-charts-api.kai-apis.workers.dev/v1/svg/kpi-card",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "X-RapidAPI-Key", "value": "YOUR_RAPIDAPI_KEY" },
+            { "name": "X-RapidAPI-Host", "value": "svg-charts-api.kai-apis.workers.dev" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"label\": \"MRR\", \"value\": \"$12,450\", \"delta\": \"+24.1%\", \"theme\": \"dark\"}",
+        "options": {}
+      },
+      "id": "http-svg-1",
+      "name": "Generate KPI Card SVG",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [480, 300]
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [[{ "node": "Generate KPI Card SVG", "type": "main", "index": 0 }]]
+    }
+  },
+  "active": false,
+  "settings": {}
+}

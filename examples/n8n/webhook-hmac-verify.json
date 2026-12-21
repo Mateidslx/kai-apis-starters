@@ -1,0 +1,42 @@
+{
+  "name": "Kai API - Webhook HMAC Verify",
+  "nodes": [
+    {
+      "parameters": { "httpMethod": "POST", "path": "incoming-webhook" },
+      "id": "webhook-trigger-1",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://webhook-hmac-api.kai-apis.workers.dev/v1/webhook/verify-hmac",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "X-RapidAPI-Key", "value": "YOUR_RAPIDAPI_KEY" },
+            { "name": "X-RapidAPI-Host", "value": "webhook-hmac-api.kai-apis.workers.dev" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ secret: \"YOUR_WEBHOOK_SECRET\", payload: JSON.stringify($json.body), signature: $json.headers[\"x-signature-256\"] || \"\" }) }}",
+        "options": {}
+      },
+      "id": "http-hmac-1",
+      "name": "Verify HMAC",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [480, 300]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [[{ "node": "Verify HMAC", "type": "main", "index": 0 }]]
+    }
+  },
+  "active": false,
+  "settings": {}
+}
