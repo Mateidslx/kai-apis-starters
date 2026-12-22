@@ -1,5 +1,5 @@
-# Kai Micro-APIs — 16 Production RapidAPI Services for AI Agents, n8n, Make & EU Compliance
-> Deterministic JSON, sub-80ms Cloudflare Edge execution, strict input validation, zero-hallucination verification, and $0/mo Basic Free tiers across all 16 RapidAPI Hub listings.
+# Kai Micro-APIs — 18 Production RapidAPI Services for AI Agents, n8n, Make & EU Compliance
+> Deterministic JSON, sub-80ms Cloudflare Edge execution, strict input validation, zero-hallucination verification, and $0/mo Basic Free tiers across all 18 RapidAPI Hub listings.
 
 ## Creator Catalog & Repositories
 - RapidAPI Creator Profile: https://rapidapi.com/user/MateiDeSaintLeger
@@ -8,7 +8,7 @@
 - n8n & Make Guardrail Templates: https://github.com/Mateidslx/n8n-ai-agent-guardrails
 - EU E-Invoice Validator CLI (UBL 2.1 / EN 16931): https://github.com/Mateidslx/eu-einvoice-ubl-facturx-cli
 
-## All 16 Live RapidAPI Listings
+## All 18 Live RapidAPI Listings
 1. Edge SVG Charts, Sparklines & KPI Badges API: https://rapidapi.com/MateiDeSaintLeger/api/edge-svg-charts-sparklines-kpi-badges-api
 2. AI Agent Tool-Schema & MCP Validator API: https://rapidapi.com/MateiDeSaintLeger/api/ai-agent-tool-schema-mcp-validator-api
 3. Webhook Signature & HMAC Verifier API: https://rapidapi.com/MateiDeSaintLeger/api/webhook-signature-hmac-verifier-api
@@ -25,3 +25,5 @@
 14. Pure SVG Telemetry Charts Sparklines & Status Badges: https://rapidapi.com/MateiDeSaintLeger/api/pure-svg-telemetry-charts-sparklines-status-badges
 15. Kai Developer Utility Suite: https://rapidapi.com/MateiDeSaintLeger/api/kai-developer-utility-suite1
 16. Dynamic OG Image & Social Card Generator API: https://rapidapi.com/MateiDeSaintLeger/api/dynamic-og-image-social-card-generator-api
+17. SSL Certificate, DNS & Domain Health Monitor API: https://rapidapi.com/MateiDeSaintLeger/api/ssl-certificate-dns-domain-health-monitor-api
+18. Link Preview, OpenGraph & SEO Meta Extractor API: https://rapidapi.com/MateiDeSaintLeger/api/link-preview-opengraph-seo-meta-extractor-api
