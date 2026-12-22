@@ -1,8 +1,8 @@
-"""Starter: EU E-Invoice (UBL 2.1 / EN-16931) Validator API via RapidAPI."""
+"""Starter: EU E-Invoice (Factur-X / UBL 2.1 / EN 16931) Validator API via RapidAPI."""
 import os
 import requests
 
-BASE_URL = "https://kai-vps-gateway.kai-apis.workers.dev"
+HOST = "eu-e-invoice-factur-x-ubl-validator-api.p.rapidapi.com"
 RAPIDAPI_KEY = os.environ["RAPIDAPI_KEY"]
 
 SAMPLE_UBL = """<?xml version="1.0" encoding="UTF-8"?>
@@ -32,9 +32,9 @@ SAMPLE_UBL = """<?xml version="1.0" encoding="UTF-8"?>
 headers = {
     "Content-Type": "application/json",
     "X-RapidAPI-Key": RAPIDAPI_KEY,
-    "X-RapidAPI-Host": "kai-vps-gateway.kai-apis.workers.dev",
+    "X-RapidAPI-Host": HOST,
 }
 
-resp = requests.post(f"{BASE_URL}/v2/einvoice/validate-ubl", headers=headers, json={"xml": SAMPLE_UBL}, timeout=15)
+resp = requests.post(f"https://{HOST}/v2/einvoice/validate-ubl", headers=headers, json={"xml": SAMPLE_UBL}, timeout=15)
 resp.raise_for_status()
 print(resp.json())

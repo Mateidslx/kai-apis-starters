@@ -1,14 +1,14 @@
-"""Starter: AI Agent Tool-Schema & Payload Validator API via RapidAPI."""
+"""Starter: AI Agent Tool-Schema & MCP Validator API via RapidAPI."""
 import os
 import requests
 
-BASE_URL = "https://agent-tools-api.kai-apis.workers.dev"
+HOST = "ai-agent-tool-schema-mcp-validator-api.p.rapidapi.com"
 RAPIDAPI_KEY = os.environ["RAPIDAPI_KEY"]
 
 headers = {
     "Content-Type": "application/json",
     "X-RapidAPI-Key": RAPIDAPI_KEY,
-    "X-RapidAPI-Host": "agent-tools-api.kai-apis.workers.dev",
+    "X-RapidAPI-Host": HOST,
 }
 
 payload = {
@@ -23,6 +23,6 @@ payload = {
     "arguments": {"email": "dev@acme.com", "limit": "10"},
 }
 
-resp = requests.post(f"{BASE_URL}/v1/tools/validate-call", headers=headers, json=payload, timeout=15)
+resp = requests.post(f"https://{HOST}/v1/tools/validate-call", headers=headers, json=payload, timeout=15)
 resp.raise_for_status()
 print(resp.json())

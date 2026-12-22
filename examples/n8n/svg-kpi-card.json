@@ -1,9 +1,9 @@
 {
-  "name": "Kai API - SVG KPI Card",
+  "name": "Kai Visuals - Edge SVG KPI Card",
   "nodes": [
     {
       "parameters": {},
-      "id": "manual-trigger-2",
+      "id": "manual-trigger-svg-1",
       "name": "When clicking Test workflow",
       "type": "n8n-nodes-base.manualTrigger",
       "typeVersion": 1,
@@ -12,12 +12,12 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://svg-charts-api.kai-apis.workers.dev/v1/svg/kpi-card",
+        "url": "https://edge-svg-charts-sparklines-kpi-badges-api.p.rapidapi.com/v1/svg/kpi-card",
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
             { "name": "X-RapidAPI-Key", "value": "YOUR_RAPIDAPI_KEY" },
-            { "name": "X-RapidAPI-Host", "value": "svg-charts-api.kai-apis.workers.dev" }
+            { "name": "X-RapidAPI-Host", "value": "edge-svg-charts-sparklines-kpi-badges-api.p.rapidapi.com" }
           ]
         },
         "sendBody": true,

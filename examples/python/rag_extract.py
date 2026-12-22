@@ -1,18 +1,18 @@
-"""Starter: AI RAG Web-to-Markdown Extractor API via RapidAPI."""
+"""Starter: AI Web Scraper & Markdown RAG API via RapidAPI."""
 import os
 import requests
 
-BASE_URL = "https://kai-vps-gateway.kai-apis.workers.dev"
+HOST = "ai-web-scraper-markdown-rag.p.rapidapi.com"
 RAPIDAPI_KEY = os.environ["RAPIDAPI_KEY"]
 
 headers = {
     "Content-Type": "application/json",
     "X-RapidAPI-Key": RAPIDAPI_KEY,
-    "X-RapidAPI-Host": "kai-vps-gateway.kai-apis.workers.dev",
+    "X-RapidAPI-Host": HOST,
 }
 
 resp = requests.post(
-    f"{BASE_URL}/v2/rag/web-to-markdown",
+    f"https://{HOST}/v2/rag/web-to-markdown",
     headers=headers,
     json={"url": "https://example.com", "include_links": True},
     timeout=20,

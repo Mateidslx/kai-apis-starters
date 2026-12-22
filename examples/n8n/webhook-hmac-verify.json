@@ -1,5 +1,5 @@
 {
-  "name": "Kai API - Webhook HMAC Verify",
+  "name": "Kai Guardrail - Webhook HMAC Verify",
   "nodes": [
     {
       "parameters": { "httpMethod": "POST", "path": "incoming-webhook" },
@@ -12,12 +12,12 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://webhook-hmac-api.kai-apis.workers.dev/v1/webhook/verify-hmac",
+        "url": "https://webhook-signature-hmac-verifier-api.p.rapidapi.com/v1/webhook/verify-hmac",
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
             { "name": "X-RapidAPI-Key", "value": "YOUR_RAPIDAPI_KEY" },
-            { "name": "X-RapidAPI-Host", "value": "webhook-hmac-api.kai-apis.workers.dev" }
+            { "name": "X-RapidAPI-Host", "value": "webhook-signature-hmac-verifier-api.p.rapidapi.com" }
           ]
         },
         "sendBody": true,

@@ -1,18 +1,18 @@
-"""Starter: Edge SVG Charts & KPI Badges API via RapidAPI."""
+"""Starter: Edge SVG Charts, Sparklines & KPI Badges API via RapidAPI."""
 import os
 import requests
 
-BASE_URL = "https://svg-charts-api.kai-apis.workers.dev"
+HOST = "edge-svg-charts-sparklines-kpi-badges-api.p.rapidapi.com"
 RAPIDAPI_KEY = os.environ["RAPIDAPI_KEY"]
 
 headers = {
     "Content-Type": "application/json",
     "X-RapidAPI-Key": RAPIDAPI_KEY,
-    "X-RapidAPI-Host": "svg-charts-api.kai-apis.workers.dev",
+    "X-RapidAPI-Host": HOST,
 }
 
 resp = requests.post(
-    f"{BASE_URL}/v1/svg/kpi-card",
+    f"https://{HOST}/v1/svg/kpi-card",
     headers=headers,
     json={"label": "MRR", "value": "$12,450", "delta": "+24.1%", "theme": "dark"},
     timeout=15,

@@ -1,0 +1,42 @@
+{
+  "name": "Kai Guardrail - Text-to-SQL Safety Audit",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-sql-1",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://sql-security-guard-dialect-transpiler.p.rapidapi.com/v2/sql/safety-audit",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "X-RapidAPI-Key", "value": "YOUR_RAPIDAPI_KEY" },
+            { "name": "X-RapidAPI-Host", "value": "sql-security-guard-dialect-transpiler.p.rapidapi.com" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"sql\": \"SELECT id, email, plan FROM accounts WHERE active = true LIMIT 50;\", \"enforce_readonly\": true}",
+        "options": {}
+      },
+      "id": "http-sql-1",
+      "name": "Audit SQL Safety",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [480, 300]
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [[{ "node": "Audit SQL Safety", "type": "main", "index": 0 }]]
+    }
+  },
+  "active": false,
+  "settings": {}
+}
