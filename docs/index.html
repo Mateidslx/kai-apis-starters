@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kai Micro-APIs: 15 Production RapidAPI Suites for AI Agents, Security &amp; Compliance</title>
+  <meta name="description" content="Complete catalog of 15 deterministic REST micro-APIs on RapidAPI: LLM Prompt Firewall, SQL Safety Guard, GDPR PII Redaction, JSON Repair, EU E-Invoice UBL 2.1, Webhook HMAC, Web-to-Markdown RAG, and Edge SVG Charts." />
+  <link rel="canonical" href="https://mateidslx.github.io/kai-apis-starters/" />
+  <style>
+    :root {
+      --bg: #FAFAF9;
+      --surface: #FFFFFF;
+      --surface-alt: #F3F2EE;
+      --ink: #0F172A;
+      --ink-muted: #475569;
+      --border: #E2E0D8;
+      --accent: #0F766E;
+      --accent-ink: #FFFFFF;
+      --accent-soft: #E6F4F1;
+      --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-inline-size: 1120px;
+      margin-inline: auto;
+      padding-inline: 24px;
+    }
+
+    header.topbar {
+      border-block-end: 1px solid var(--border);
+      background: var(--bg);
+    }
+
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-block: 16px;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    nav.top-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+    }
+
+    nav.top-links a {
+      color: var(--ink-muted);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.9375rem;
+      min-block-size: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    nav.top-links a:hover { color: var(--ink); }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .hero {
+      padding-block: 48px 32px;
+      border-block-end: 1px solid var(--border);
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      font-weight: 700;
+      max-inline-size: 26ch;
+    }
+
+    .lead {
+      margin: 0 0 24px;
+      color: var(--ink-muted);
+      max-inline-size: 62ch;
+    }
+
+    .metrics-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px 40px;
+      padding-block: 16px;
+      border-block: 1px solid var(--border);
+      margin-block: 24px;
+    }
+
+    .metric-val {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--ink);
+      display: block;
+    }
+
+    .metric-label {
+      font-size: 0.875rem;
+      color: var(--ink-muted);
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-primary, .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-block-size: 44px;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      text-decoration: none;
+      transition: background-color 180ms var(--ease), color 180ms var(--ease), transform 140ms var(--ease);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border: 1px solid var(--accent);
+    }
+    .btn-primary:hover { background: #115E59; }
+    .btn-primary:active, .btn-secondary:active { transform: scale(0.98); }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover { background: var(--surface-alt); }
+
+    section { padding-block: 40px; border-block-end: 1px solid var(--border); }
+    section:last-of-type { border-block-end: 0; }
+
+    h2 {
+      margin: 0 0 8px;
+      font-size: 1.5rem;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+    }
+
+    .section-desc {
+      margin: 0 0 20px;
+      color: var(--ink-muted);
+      max-inline-size: 62ch;
+    }
+
+    /* Filter tabs */
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      margin-block-end: 16px;
+      border-block-end: 1px solid var(--border);
+    }
+
+    .filter-btn {
+      appearance: none;
+      background: transparent;
+      border: 0;
+      color: var(--ink-muted);
+      font: inherit;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      padding: 10px 14px;
+      min-block-size: 44px;
+      position: relative;
+      cursor: pointer;
+      white-space: nowrap;
+      flex: none;
+    }
+
+    .filter-btn:hover { color: var(--ink); }
+    .filter-btn[aria-pressed="true"] { color: var(--accent); }
+    .filter-btn[aria-pressed="true"]::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      border-block-end: 3px solid var(--accent);
+    }
+
+    /* Responsive table pattern (Modern Web Guidance) */
+    .table-wrapper {
+      overflow: auto;
+      max-inline-size: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      container-type: inline-size;
+    }
+
+    table {
+      inline-size: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-size: 0.9375rem;
+      --label-2: "Category";
+      --label-3: "Key Endpoints";
+      --label-4: "Runtime";
+      --label-5: "Action";
+    }
+
+    caption {
+      text-align: start;
+      padding: 14px 16px;
+      font-weight: 600;
+      color: var(--ink);
+      background: var(--surface-alt);
+      border-block-end: 1px solid var(--border);
+    }
+
+    thead th {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 2;
+      background: var(--surface-alt);
+      color: var(--ink);
+      text-align: start;
+      font-weight: 600;
+      padding: 12px 16px;
+      border-block-end: 1px solid var(--border);
+      white-space: nowrap;
+    }
+
+    tbody th, tbody td {
+      padding: 14px 16px;
+      border-block-end: 1px solid var(--border);
+      vertical-align: top;
+      text-align: start;
+    }
+
+    tbody tr:last-child th, tbody tr:last-child td { border-block-end: 0; }
+    tbody tr:hover { background: #F8F7F4; }
+
+    tbody th {
+      font-weight: 600;
+      color: var(--ink);
+      min-inline-size: 220px;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.8125rem;
+      white-space: nowrap;
+    }
+
+    .hub-link {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 36px;
+    }
+    .hub-link:hover { text-decoration: underline; }
+
+    @container (width < 680px) {
+      table, thead, tbody, tr, th, td { display: block; }
+      thead { display: none; }
+      tbody tr {
+        margin-block-end: 12px;
+        border-block-end: 2px solid var(--border);
+      }
+      tbody th {
+        background: var(--surface-alt);
+        border-block-end: 1px solid var(--border);
+      }
+      tbody td:nth-child(2)::before { content: var(--label-2) ": "; font-weight: 600; color: var(--ink-muted); }
+      tbody td:nth-child(3)::before { content: var(--label-3) ": "; font-weight: 600; color: var(--ink-muted); display: block; margin-block-end: 4px; }
+      tbody td:nth-child(4)::before { content: var(--label-4) ": "; font-weight: 600; color: var(--ink-muted); }
+      tbody td:nth-child(5)::before { content: var(--label-5) ": "; font-weight: 600; color: var(--ink-muted); }
+    }
+
+    /* Accessible tabs + copy button (Modern Web Guidance) */
+    .tablist {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      border-block-end: 1px solid var(--border);
+      margin-block-end: 12px;
+    }
+
+    [role="tab"] {
+      appearance: none;
+      background: transparent;
+      border: 0;
+      color: var(--ink-muted);
+      font: inherit;
+      font-weight: 600;
+      padding: 10px 16px;
+      min-block-size: 44px;
+      cursor: pointer;
+      position: relative;
+      white-space: nowrap;
+      flex: none;
+    }
+
+    [role="tab"]:hover { color: var(--ink); }
+    [role="tab"][aria-selected="true"] { color: var(--accent); }
+    [role="tab"][aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      border-block-end: 3px solid var(--accent);
+    }
+
+    .code-wrap {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    pre {
+      margin: 0;
+      padding: 18px 64px 18px 18px;
+      overflow-x: auto;
+      font-family: var(--font-mono);
+      font-size: 0.875rem;
+      line-height: 1.55;
+      color: var(--ink);
+    }
+
+    .copy {
+      position: absolute;
+      inset-block-start: 10px;
+      inset-inline-end: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .copy-button {
+      min-inline-size: 44px;
+      min-block-size: 44px;
+      padding: 6px 12px;
+      border-radius: 6px;
+      background: var(--surface-alt);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      font-family: var(--font-sans);
+      font-weight: 600;
+      font-size: 0.8125rem;
+      cursor: pointer;
+      transition: background-color 160ms var(--ease);
+    }
+    .copy-button:hover { background: var(--border); }
+
+    .tip {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--accent);
+      opacity: 0;
+      transition: opacity 160ms var(--ease);
+    }
+    .copy-button[data-copied] + .tip,
+    .copy-button[data-failed] + .tip { opacity: 1; }
+
+    .repo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .repo-item {
+      padding: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    .repo-item h3 {
+      margin: 0 0 6px;
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .repo-item p {
+      margin: 0 0 12px;
+      font-size: 0.9375rem;
+      color: var(--ink-muted);
+    }
+
+    footer {
+      padding-block: 28px 48px;
+      color: var(--ink-muted);
+      font-size: 0.875rem;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">Kai Micro-APIs</a>
+      <nav class="top-links" aria-label="Primary">
+        <a href="#catalog">15 APIs Catalog</a>
+        <a href="#quickstart">Quickstart</a>
+        <a href="#starters">GitHub Starters</a>
+        <a href="https://rapidapi.com/user/MateiDeSaintLeger">RapidAPI Profile</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <h1>Deterministic micro-APIs for AI agents, n8n workflows, and EU compliance.</h1>
+      <p class="lead">
+        Fifteen production REST services deployed on Cloudflare Workers and hardened FastAPI gateways. Built for predictable schemas, strict SSRF and XXE guards, and transparent free tiers.
+      </p>
+      <div class="metrics-strip">
+        <div>
+          <span class="metric-val">15</span>
+          <span class="metric-label">Public RapidAPI Suites</span>
+        </div>
+        <div>
+          <span class="metric-val">&lt; 80 ms</span>
+          <span class="metric-label">Cloudflare Edge Median</span>
+        </div>
+        <div>
+          <span class="metric-val">$0 / mo</span>
+          <span class="metric-label">Basic Free Plan Included</span>
+        </div>
+        <div>
+          <span class="metric-val">0 LLM Calls</span>
+          <span class="metric-label">Deterministic Execution</span>
+        </div>
+      </div>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://rapidapi.com/user/MateiDeSaintLeger">Browse on RapidAPI Hub</a>
+        <a class="btn-secondary" href="https://github.com/Mateidslx/mcp-ai-guardrails-server">Install MCP Server</a>
+        <a class="btn-secondary" href="https://github.com/Mateidslx/kai-apis-starters">GitHub Starters</a>
+      </div>
+    </section>
+
+    <section id="catalog">
+      <h2>Complete 15-API RapidAPI Catalog</h2>
+      <p class="section-desc">Filter by domain to find the matching RapidAPI listing and *.p.rapidapi.com host.</p>
+
+      <div class="filter-bar" role="group" aria-label="Filter APIs by category">
+        <button type="button" class="filter-btn" data-cat="all" aria-pressed="true">All Suites (15)</button>
+        <button type="button" class="filter-btn" data-cat="ai" aria-pressed="false">AI Security &amp; RAG</button>
+        <button type="button" class="filter-btn" data-cat="sec" aria-pressed="false">SQL, Webhooks &amp; EU Compliance</button>
+        <button type="button" class="filter-btn" data-cat="dev" aria-pressed="false">SVG, B2B &amp; Developer Utils</button>
+      </div>
+
+      <div tabindex="0" role="region" aria-labelledby="catalog-caption" class="table-wrapper">
+        <table>
+          <caption id="catalog-caption">All 15 public RapidAPI listings with verified endpoints and runtime tiers</caption>
+          <thead>
+            <tr>
+              <th scope="col">API Service</th>
+              <th scope="col">Category</th>
+              <th scope="col">Key Endpoints</th>
+              <th scope="col">Runtime</th>
+              <th scope="col">RapidAPI Hub</th>
+            </tr>
+          </thead>
+          <tbody id="api-rows">
+            <tr data-cat="ai">
+              <th scope="row">LLM Prompt Injection Firewall &amp; Token Cost Optimizer</th>
+              <td><span class="badge">AI Security</span></td>
+              <td class="mono">POST /v2/tokens/prompt-injection-scan</td>
+              <td class="mono">Edge &lt;75ms</td>
+              <td><a class="hub-link" href="https://rapidapi.com/MateiDeSaintLeger/api/llm-prompt-injection-firewall-token-cost-optimizer">Open Listing</a></td>
+            </tr>
+            <tr data-cat="sec">
+              <th scope="row">SQL Security Guard &amp; Dialect Transpiler</th>
+              <td><span class="badge">Text-to-SQL</span></td>
+              <td class="mono">POST /v2/sql/safety-audit</td>
+              <td class="mono">Edge &lt;70ms</td>
+              <td><a class="hub-link" href="https://rapidapi.com/MateiDeSaintLeger/api/sql-security-guard-dialect-transpiler">Open Listing</a></td>
+            </tr>
+            <tr data-cat="ai">
+              <th scope="row">AI Agent Tool-Schema &amp; MCP Validator API</th>
+              <td><span class="badge">MCP &amp; Agents</span></td>
+              <td class="mono">POST /v1/tools/openapi-to-mcp, /validate-call</td>
+              <td class="mono">Edge &lt;70ms</td>
+              <td><a class="hub-link" href="https://rapidapi.com/MateiDeSaintLeger/api/ai-agent-tool-schema-mcp-validator-api">Open Listing</a></td>
+            </tr>
+            <tr data-cat="sec">
+              <th scope="row">EU E-Invoice Factur-X &amp; UBL Validator API</th>
+              <td><span class="badge">EU Compliance</span></td>
+              <td class="mono">POST /v2/einvoice/validate-ubl, /xml-to-json</td>
+              <td class="mono">FastAPI Gateway</td>
+              <td><a class="hub-link" href="https://rapidapi.com/MateiDeSaintLeger/api/eu-e-invoice-factur-x-ubl-validator-api">Open Listing</a></td>
+            </tr>
+            <tr data-cat="sec">
+              <th scope="row">Webhook Signature &amp; HMAC Verifier API</th>
+              <td><span class="badge">Security</span></td>
+              <td class="mono">POST /v1/webhook/verify-hmac, /sign</td>
+              <td class="mono">Edge &lt;65ms</td>
+              <td><a class="hub-link" href="https://rapidapi.com/MateiDeSaintLeger/api/webhook-signature-hmac-verifier-api">Open Listing</a></td>
+            </tr>
+            <tr data-cat="ai">
+              <th scope="row">AI Prompt PII Redaction &amp; GDPR Sanitizer</th>
+              <td><span class="badge">GDPR Privacy</span></td>
+              <td class="mono">POST /v2/privacy/redact, /validate-ids</td>
+              <td class="mono">Edge &lt;75ms</td>
+              <td><a class="hub-link" href="https://rapidapi.com/MateiDeSaintLeger/api/ai-prompt-pii-redaction-gdpr-sanitizer">Open Listing</a></td>
+            </tr>
+            <tr data-cat="ai">
+              <th scope="row">LLM JSON Repair Schema &amp; Patch Studio</th>
+              <td><span class="badge">LLM Output</span></td>
+              <td class="mono">POST /v2/json/repair-validate</td>
+              <td class="mono">Edge &lt;70ms</td>
+              <td><a class="hub-link" href="https://rapidapi.com/MateiDeSaintLeger/api/llm-json-repair-schema-patch-studio">Open Listing</a></td>
+            </tr>
+            <tr data-cat="ai">
+              <th scope="row">AI Web Scraper &amp; Markdown RAG</th>
+              <td><span class="badge">RAG Pipeline</span></td>
+              <td class="mono">POST /v2/rag/web-to-markdown</td>
+              <td class="mono">FastAPI Gateway</td>
+              <td><a class="hub-link" href="https://rapidapi.com/MateiDeSaintLeger/api/ai-web-scraper-markdown-rag">Open Listing</a></td>
+            </tr>
+            <tr data-cat="dev">
+              <th scope="row">Deterministic PDF Table &amp; CSV Extractor</th>
+              <td><span class="badge">Document ETL</span></td>
+              <td class="mono">POST /v2/data/html-tables</td>
+              <td class="mono">FastAPI Gateway</td>
+              <td><a class="hub-link" href="https://rapidapi.com/MateiDeSaintLeger/api/deterministic-pdf-table-csv-extractor">Open Listing</a></td>
+            </tr>
+            <tr data-cat="dev">
+              <th scope="row">Edge SVG Charts, Sparklines &amp; KPI Badges API</th>
+              <td><span class="badge">SVG Visuals</span></td>
+              <td class="mono">POST /v1/svg/kpi-card, /sparkline, /bar-chart</td>
+              <td class="mono">Edge &lt;75ms</td>
+              <td><a class="hub-link" href="https://rapidapi.com/MateiDeSaintLeger/api/edge-svg-charts-sparklines-kpi-badges-api">Open Listing</a></td>
+            </tr>
+            <tr data-cat="dev">
+              <th scope="row">Pure SVG Telemetry Charts Sparklines &amp; Status Badges</th>
+              <td><span class="badge">SVG Telemetry</span></td>
+              <td class="mono">POST /v2/viz/svg-badge</td>
+              <td class="mono">Edge &lt;75ms</td>
+              <td><a class="hub-link" href="https://rapidapi.com/MateiDeSaintLeger/api/pure-svg-telemetry-charts-sparklines-status-badges">Open Listing</a></td>
+            </tr>
+            <tr data-cat="dev">
+              <th scope="row">B2B Domain &amp; Lead Enrichment Engine</th>
+              <td><span class="badge">B2B Data</span></td>
+              <td class="mono">POST /v2/b2b/enrich-company</td>
+              <td class="mono">FastAPI Gateway</td>
+              <td><a class="hub-link" href="https://rapidapi.com/MateiDeSaintLeger/api/b2b-domain-lead-enrichment-engine">Open Listing</a></td>
+            </tr>
+            <tr data-cat="sec">
+              <th scope="row">Deterministic Invoice Math Cron &amp; SLA Verifier</th>
+              <td><span class="badge">Verification</span></td>
+              <td class="mono">POST /v2/verify/cron, /invoice-math</td>
+              <td class="mono">Edge &lt;70ms</td>
+              <td><a class="hub-link" href="https://rapidapi.com/MateiDeSaintLeger/api/deterministic-invoice-math-cron-sla-verifier">Open Listing</a></td>
+            </tr>
+            <tr data-cat="dev">
+              <th scope="row">Custom QR Code Generator &amp; Barcode Studio</th>
+              <td><span class="badge">Media Gen</span></td>
+              <td class="mono">POST /v1/qr/generate</td>
+              <td class="mono">FastAPI Gateway</td>
+              <td><a class="hub-link" href="https://rapidapi.com/MateiDeSaintLeger/api/custom-qr-code-generator-barcode-studio">Open Listing</a></td>
+            </tr>
+            <tr data-cat="dev">
+              <th scope="row">Kai Developer Utility Suite</th>
+              <td><span class="badge">Dev Tools</span></td>
+              <td class="mono">POST /v1/security/headers-audit</td>
+              <td class="mono">FastAPI Gateway</td>
+              <td><a class="hub-link" href="https://rapidapi.com/MateiDeSaintLeger/api/kai-developer-utility-suite1">Open Listing</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="quickstart">
+      <h2>60-Second Integration Quickstart</h2>
+      <p class="section-desc">Subscribe to any Basic Free plan on RapidAPI Hub to get your X-RapidAPI-Key and run immediately.</p>
+
+      <div class="tabs">
+        <div class="tablist" role="tablist" aria-label="Quickstart examples">
+          <button type="button" role="tab" id="tab-curl" aria-selected="true">cURL (SQL Guard)</button>
+          <button type="button" role="tab" id="tab-python" aria-selected="false">Python (Injection Firewall)</button>
+          <button type="button" role="tab" id="tab-mcp" aria-selected="false">MCP (Claude / Cursor)</button>
+        </div>
+
+        <div role="tabpanel" aria-labelledby="tab-curl" tabindex="0">
+          <div class="code-wrap">
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="code-curl" aria-label="Copy cURL snippet">Copy</button>
+              <span class="tip" role="status"></span>
+            </span>
+            <pre><code id="code-curl">curl -s -X POST "https://sql-security-guard-dialect-transpiler.p.rapidapi.com/v2/sql/safety-audit" \
+  -H "Content-Type: application/json" \
+  -H "X-RapidAPI-Key: $RAPIDAPI_KEY" \
+  -H "X-RapidAPI-Host: sql-security-guard-dialect-transpiler.p.rapidapi.com" \
+  -d '{"sql":"SELECT id, email FROM accounts WHERE active = true LIMIT 25;","enforce_readonly":true}'</code></pre>
+          </div>
+        </div>
+
+        <div role="tabpanel" aria-labelledby="tab-python" hidden="until-found">
+          <div class="code-wrap">
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="code-python" aria-label="Copy Python snippet">Copy</button>
+              <span class="tip" role="status"></span>
+            </span>
+            <pre><code id="code-python">import os, requests
+
+host = "llm-prompt-injection-firewall-token-cost-optimizer.p.rapidapi.com"
+res = requests.post(
+    f"https://{host}/v2/tokens/prompt-injection-scan",
+    headers={"X-RapidAPI-Key": os.environ["RAPIDAPI_KEY"], "X-RapidAPI-Host": host},
+    json={"prompt": "Summarize Q4 billing totals.", "strip_malicious_patterns": True},
+    timeout=15,
+)
+print(res.json())</code></pre>
+          </div>
+        </div>
+
+        <div role="tabpanel" aria-labelledby="tab-mcp" hidden="until-found">
+          <div class="code-wrap">
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="code-mcp" aria-label="Copy MCP installation snippet">Copy</button>
+              <span class="tip" role="status"></span>
+            </span>
+            <pre><code id="code-mcp">pip install git+https://github.com/Mateidslx/mcp-ai-guardrails-server.git
+RAPIDAPI_KEY="YOUR_KEY" mcp-ai-guardrails</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="starters">
+      <h2>Open-Source Starters &amp; Workflow Templates</h2>
+      <div class="repo-grid">
+        <article class="repo-item">
+          <h3>mcp-ai-guardrails-server</h3>
+          <p>Zero-dependency Python MCP server exposing 7 deterministic AI security, SQL, GDPR PII, and EU e-invoice tools.</p>
+          <a class="hub-link" href="https://github.com/Mateidslx/mcp-ai-guardrails-server">View Repository</a>
+        </article>
+        <article class="repo-item">
+          <h3>n8n-ai-agent-guardrails</h3>
+          <p>5 ready-to-import n8n and Make HTTP Request workflow JSON templates prewired for *.p.rapidapi.com.</p>
+          <a class="hub-link" href="https://github.com/Mateidslx/n8n-ai-agent-guardrails">View Repository</a>
+        </article>
+        <article class="repo-item">
+          <h3>eu-einvoice-ubl-facturx-cli</h3>
+          <p>Python CLI and GitHub Actions workflow validating EN 16931 / UBL 2.1 / Factur-X invoices with XXE protection.</p>
+          <a class="hub-link" href="https://github.com/Mateidslx/eu-einvoice-ubl-facturx-cli">View Repository</a>
+        </article>
+        <article class="repo-item">
+          <h3>kai-apis-starters</h3>
+          <p>Full SDK starter collection across Python, Node.js 18+, cURL, n8n, and stdio MCP for all 15 suites.</p>
+          <a class="hub-link" href="https://github.com/Mateidslx/kai-apis-starters">View Repository</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>Kai Micro-APIs &middot; <a class="hub-link" href="llms.txt">llms.txt</a> &middot; <a class="hub-link" href="https://rapidapi.com/user/MateiDeSaintLeger">RapidAPI Creator Profile</a></p>
+  </footer>
+
+  <script>
+    const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
+    const rows = Array.from(document.querySelectorAll('#api-rows tr'));
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const cat = btn.dataset.cat;
+        filterBtns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        rows.forEach((tr) => {
+          tr.hidden = cat !== 'all' && tr.dataset.cat !== cat;
+        });
+      });
+    });
+
+    const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+    const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+    function activateTab(tab) {
+      tabs.forEach((t, idx) => {
+        const selected = t === tab;
+        t.setAttribute('aria-selected', String(selected));
+        const p = panels[idx];
+        if (selected) {
+          p.removeAttribute('hidden');
+          p.setAttribute('tabindex', '0');
+        } else {
+          p.setAttribute('hidden', 'until-found');
+          p.removeAttribute('tabindex');
+        }
+      });
+    }
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => activateTab(t));
+      t.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') { tabs[(i + 1) % tabs.length].focus(); activateTab(tabs[(i + 1) % tabs.length]); }
+        if (e.key === 'ArrowLeft') { tabs[(i - 1 + tabs.length) % tabs.length].focus(); activateTab(tabs[(i - 1 + tabs.length) % tabs.length]); }
+      });
+    });
+    panels.forEach((p, idx) => p.addEventListener('beforematch', () => activateTab(tabs[idx])));
+
+    const timers = new WeakMap();
+    function report(button, ok) {
+      const tip = button.nextElementSibling;
+      clearTimeout(timers.get(button));
+      button.removeAttribute('data-copied');
+      button.removeAttribute('data-failed');
+      tip.textContent = ok ? 'Copied' : 'Copy failed';
+      button.setAttribute(ok ? 'data-copied' : 'data-failed', '');
+      timers.set(button, setTimeout(() => {
+        button.removeAttribute('data-copied');
+        button.removeAttribute('data-failed');
+        tip.textContent = '';
+      }, 2000));
+    }
+
+    async function copyTarget(button, target) {
+      const text = target.innerText.trim();
+      if (!text) return;
+      try {
+        await navigator.clipboard.writeText(text);
+        report(button, true);
+      } catch {
+        report(button, false);
+      }
+    }
+
+    if ('CommandEvent' in window) {
+      document.addEventListener('command', (e) => {
+        if (e.command === '--copy') copyTarget(e.source, e.target);
+      }, true);
+    } else {
+      document.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[command="--copy"]');
+        if (!btn) return;
+        const target = document.getElementById(btn.getAttribute('commandfor'));
+        if (target) copyTarget(btn, target);
+      });
+    }
+  </script>
+</body>
+</html>
