@@ -10,6 +10,8 @@ Runnable **Python**, **Node.js**, **cURL**, and **n8n** starters for the 8 deter
 - [AI Agent Tool-Schema & MCP Validator](https://rapidapi.com/MateiDeSaintLeger/api/ai-agent-tool-schema-mcp-validator-api)
 - [SQL Security Guard & Dialect Transpiler](https://rapidapi.com/MateiDeSaintLeger/api/sql-security-guard-dialect-transpiler)
 - [LLM Prompt Injection Firewall & Token Optimizer](https://rapidapi.com/MateiDeSaintLeger/api/llm-prompt-injection-firewall-token-cost-optimizer)
+- [Webhook Signature & HMAC Verifier](https://rapidapi.com/MateiDeSaintLeger/api/webhook-signature-hmac-verifier-api)
+- [EU E-Invoice (Factur-X / UBL) Validator](https://rapidapi.com/MateiDeSaintLeger/api/eu-e-invoice-factur-x-ubl-validator-api)
 
 ## API Suites Catalog
 
