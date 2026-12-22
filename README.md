@@ -1,11 +1,11 @@
 # Kai Micro-APIs — Python, Node.js, cURL, n8n & MCP Starters
 
-Runnable **Python**, **Node.js**, **cURL**, **n8n**, and **Model Context Protocol (MCP)** starters for all **15 public Kai micro-APIs on RapidAPI**. Zero external LLM hallucinations, `<75ms` on Cloudflare Edge endpoints, strict JSON schemas, and free tiers on every suite.
+Runnable **Python**, **Node.js**, **cURL**, **n8n**, and **Model Context Protocol (MCP)** starters for all **16 public Kai micro-APIs on RapidAPI**. Zero external LLM hallucinations, `<75ms` on Cloudflare Edge endpoints, strict JSON schemas, and free tiers on every suite.
 
 - **Live Developer Portal**: https://kai-docs.kai-apis.workers.dev
 - **RapidAPI Creator Profile**: https://rapidapi.com/user/MateiDeSaintLeger
 
-## All 15 Live RapidAPI Hub Suites (`*.p.rapidapi.com`)
+## All 16 Live RapidAPI Hub Suites (`*.p.rapidapi.com`)
 
 | # | API Listing | Key Endpoints | RapidAPI Host |
 | :--- | :--- | :--- | :--- |
@@ -24,6 +24,7 @@ Runnable **Python**, **Node.js**, **cURL**, **n8n**, and **Model Context Protoco
 | 13 | [Custom QR Code Generator & Barcode Studio](https://rapidapi.com/MateiDeSaintLeger/api/custom-qr-code-generator-barcode-studio) | `/v1/qr/generate` | `custom-qr-code-generator-barcode-studio.p.rapidapi.com` |
 | 14 | [Pure SVG Telemetry Charts Sparklines & Status Badges](https://rapidapi.com/MateiDeSaintLeger/api/pure-svg-telemetry-charts-sparklines-status-badges) | `/v2/viz/svg-badge` | `pure-svg-telemetry-charts-sparklines-status-badges.p.rapidapi.com` |
 | 15 | [Kai Developer Utility Suite](https://rapidapi.com/MateiDeSaintLeger/api/kai-developer-utility-suite1) | `/v1/security/headers-audit`, `/v1/health` | `kai-developer-utility-suite1.p.rapidapi.com` |
+| 16 | [Dynamic OG Image & Social Card Generator API](https://rapidapi.com/MateiDeSaintLeger/api/dynamic-og-image-social-card-generator-api) | `/v2/og/templates`, `/v2/og/render-svg`, `/v2/og/render-png` | `dynamic-og-image-social-card-generator-api.p.rapidapi.com` |
 
 ## 60-Second Quickstart
 
