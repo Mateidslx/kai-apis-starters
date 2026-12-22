@@ -1,24 +1,29 @@
 # Kai Micro-APIs — Python, Node.js, cURL, n8n & MCP Starters
 
-Runnable **Python**, **Node.js**, **cURL**, **n8n**, and **Model Context Protocol (MCP)** starters for Kai deterministic micro-APIs on RapidAPI. Zero external LLM hallucinations, `<75ms` on Cloudflare Edge endpoints, strict JSON schemas, and free tiers on every suite.
+Runnable **Python**, **Node.js**, **cURL**, **n8n**, and **Model Context Protocol (MCP)** starters for all **15 public Kai micro-APIs on RapidAPI**. Zero external LLM hallucinations, `<75ms` on Cloudflare Edge endpoints, strict JSON schemas, and free tiers on every suite.
 
 - **Live Developer Portal**: https://kai-docs.kai-apis.workers.dev
-- **Full RapidAPI Creator Catalog (15 Public APIs)**: https://rapidapi.com/user/MateiDeSaintLeger
+- **RapidAPI Creator Profile**: https://rapidapi.com/user/MateiDeSaintLeger
 
-## Verified RapidAPI Hub Suites (`*.p.rapidapi.com`)
+## All 15 Live RapidAPI Hub Suites (`*.p.rapidapi.com`)
 
-| API Listing | Runtime | Free Tier | Key Endpoints | RapidAPI Host |
-| :--- | :--- | :--- | :--- | :--- |
-| [Edge SVG Charts, Sparklines & KPI Badges](https://rapidapi.com/MateiDeSaintLeger/api/edge-svg-charts-sparklines-kpi-badges-api) | Cloudflare Edge | 250 / mo | `/v1/svg/kpi-card`, `/v1/svg/sparkline`, `/v1/svg/bar-chart` | `edge-svg-charts-sparklines-kpi-badges-api.p.rapidapi.com` |
-| [AI Agent Tool-Schema & MCP Validator](https://rapidapi.com/MateiDeSaintLeger/api/ai-agent-tool-schema-mcp-validator-api) | Cloudflare Edge | 200 / mo | `/v1/tools/openapi-to-mcp`, `/v1/tools/validate-call`, `/v1/tools/mock-payload` | `ai-agent-tool-schema-mcp-validator-api.p.rapidapi.com` |
-| [Webhook Signature & HMAC Verifier](https://rapidapi.com/MateiDeSaintLeger/api/webhook-signature-hmac-verifier-api) | Cloudflare Edge | 300 / mo | `/v1/webhook/sign`, `/v1/webhook/verify-hmac`, `/v1/webhook/canonicalize-json` | `webhook-signature-hmac-verifier-api.p.rapidapi.com` |
-| [SQL Security Guard & Dialect Transpiler](https://rapidapi.com/MateiDeSaintLeger/api/sql-security-guard-dialect-transpiler) | Cloudflare Edge | 150 / mo | `/v2/sql/safety-audit`, `/v2/sql/transpile-format` | `sql-security-guard-dialect-transpiler.p.rapidapi.com` |
-| [LLM Prompt Injection Firewall & Token Optimizer](https://rapidapi.com/MateiDeSaintLeger/api/llm-prompt-injection-firewall-token-cost-optimizer) | Cloudflare Edge | 150 / mo | `/v2/tokens/prompt-injection-scan` | `llm-prompt-injection-firewall-token-cost-optimizer.p.rapidapi.com` |
-| [EU E-Invoice (Factur-X / UBL 2.1) Validator](https://rapidapi.com/MateiDeSaintLeger/api/eu-e-invoice-factur-x-ubl-validator-api) | FastAPI Gateway | 50 / mo | `/v2/einvoice/validate-ubl`, `/v2/einvoice/xml-to-json` | `eu-e-invoice-factur-x-ubl-validator-api.p.rapidapi.com` |
-| [AI Web Scraper & Markdown RAG](https://rapidapi.com/MateiDeSaintLeger/api/ai-web-scraper-markdown-rag) | FastAPI Gateway | 100 / mo | `/v2/rag/web-to-markdown`, `/v1/web/extract-markdown` | `ai-web-scraper-markdown-rag.p.rapidapi.com` |
-| [Deterministic PDF Table & CSV Extractor](https://rapidapi.com/MateiDeSaintLeger/api/deterministic-pdf-table-csv-extractor) | FastAPI Gateway | 100 / mo | `/v2/data/html-tables` | `deterministic-pdf-table-csv-extractor.p.rapidapi.com` |
-
-> Additional tools (GDPR PII Redaction, Malformed JSON Repair, B2B Domain Enrichment, Invoice/Cron SLA Verifier, Custom QR Studio, SVG Telemetry Badges, and Unified Dev Suite) are all available on [MateiDeSaintLeger's RapidAPI profile](https://rapidapi.com/user/MateiDeSaintLeger).
+| # | API Listing | Key Endpoints | RapidAPI Host |
+| :--- | :--- | :--- | :--- |
+| 1 | [Edge SVG Charts, Sparklines & KPI Badges API](https://rapidapi.com/MateiDeSaintLeger/api/edge-svg-charts-sparklines-kpi-badges-api) | `/v1/svg/kpi-card`, `/v1/svg/sparkline`, `/v1/svg/bar-chart` | `edge-svg-charts-sparklines-kpi-badges-api.p.rapidapi.com` |
+| 2 | [AI Agent Tool-Schema & MCP Validator API](https://rapidapi.com/MateiDeSaintLeger/api/ai-agent-tool-schema-mcp-validator-api) | `/v1/tools/openapi-to-mcp`, `/v1/tools/validate-call`, `/v1/tools/mock-payload` | `ai-agent-tool-schema-mcp-validator-api.p.rapidapi.com` |
+| 3 | [Webhook Signature & HMAC Verifier API](https://rapidapi.com/MateiDeSaintLeger/api/webhook-signature-hmac-verifier-api) | `/v1/webhook/sign`, `/v1/webhook/verify-hmac`, `/v1/webhook/canonicalize-json` | `webhook-signature-hmac-verifier-api.p.rapidapi.com` |
+| 4 | [EU E-Invoice Factur-X & UBL Validator API](https://rapidapi.com/MateiDeSaintLeger/api/eu-e-invoice-factur-x-ubl-validator-api) | `/v2/einvoice/validate-ubl`, `/v2/einvoice/xml-to-json` | `eu-e-invoice-factur-x-ubl-validator-api.p.rapidapi.com` |
+| 5 | [SQL Security Guard & Dialect Transpiler](https://rapidapi.com/MateiDeSaintLeger/api/sql-security-guard-dialect-transpiler) | `/v2/sql/safety-audit`, `/v2/sql/transpile-format` | `sql-security-guard-dialect-transpiler.p.rapidapi.com` |
+| 6 | [LLM Prompt Injection Firewall & Token Cost Optimizer](https://rapidapi.com/MateiDeSaintLeger/api/llm-prompt-injection-firewall-token-cost-optimizer) | `/v2/tokens/prompt-injection-scan` | `llm-prompt-injection-firewall-token-cost-optimizer.p.rapidapi.com` |
+| 7 | [AI Web Scraper & Markdown RAG](https://rapidapi.com/MateiDeSaintLeger/api/ai-web-scraper-markdown-rag) | `/v2/rag/web-to-markdown`, `/v1/web/extract-markdown` | `ai-web-scraper-markdown-rag.p.rapidapi.com` |
+| 8 | [Deterministic PDF Table & CSV Extractor](https://rapidapi.com/MateiDeSaintLeger/api/deterministic-pdf-table-csv-extractor) | `/v2/data/html-tables` | `deterministic-pdf-table-csv-extractor.p.rapidapi.com` |
+| 9 | [AI Prompt PII Redaction & GDPR Sanitizer](https://rapidapi.com/MateiDeSaintLeger/api/ai-prompt-pii-redaction-gdpr-sanitizer) | `/v2/privacy/redact`, `/v2/privacy/validate-ids` | `ai-prompt-pii-redaction-gdpr-sanitizer.p.rapidapi.com` |
+| 10 | [LLM JSON Repair Schema & Patch Studio](https://rapidapi.com/MateiDeSaintLeger/api/llm-json-repair-schema-patch-studio) | `/v2/json/repair-validate` | `llm-json-repair-schema-patch-studio.p.rapidapi.com` |
+| 11 | [B2B Domain & Lead Enrichment Engine](https://rapidapi.com/MateiDeSaintLeger/api/b2b-domain-lead-enrichment-engine) | `/v2/b2b/enrich-company`, `/v2/b2b/validate-email` | `b2b-domain-lead-enrichment-engine.p.rapidapi.com` |
+| 12 | [Deterministic Invoice Math Cron & SLA Verifier](https://rapidapi.com/MateiDeSaintLeger/api/deterministic-invoice-math-cron-sla-verifier) | `/v2/verify/cron`, `/v2/verify/invoice-math` | `deterministic-invoice-math-cron-sla-verifier.p.rapidapi.com` |
+| 13 | [Custom QR Code Generator & Barcode Studio](https://rapidapi.com/MateiDeSaintLeger/api/custom-qr-code-generator-barcode-studio) | `/v1/qr/generate` | `custom-qr-code-generator-barcode-studio.p.rapidapi.com` |
+| 14 | [Pure SVG Telemetry Charts Sparklines & Status Badges](https://rapidapi.com/MateiDeSaintLeger/api/pure-svg-telemetry-charts-sparklines-status-badges) | `/v2/viz/svg-badge` | `pure-svg-telemetry-charts-sparklines-status-badges.p.rapidapi.com` |
+| 15 | [Kai Developer Utility Suite](https://rapidapi.com/MateiDeSaintLeger/api/kai-developer-utility-suite1) | `/v1/security/headers-audit`, `/v1/health` | `kai-developer-utility-suite1.p.rapidapi.com` |
 
 ## 60-Second Quickstart
 
@@ -53,6 +58,8 @@ python3 examples/python/agent_tools.py
 python3 examples/python/webhook_hmac.py
 python3 examples/python/sql_guard.py
 python3 examples/python/llm_guardrail.py
+python3 examples/python/pii_redact.py
+python3 examples/python/json_repair.py
 python3 examples/python/einvoice_ubl.py
 python3 examples/python/rag_extract.py
 python3 examples/python/pdf_tables.py
