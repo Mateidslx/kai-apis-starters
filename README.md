@@ -5,6 +5,9 @@ Runnable **Python**, **Node.js**, **cURL**, **n8n**, and **Model Context Protoco
 - **Live Developer Portal**: https://kai-docs.kai-apis.workers.dev
 - **RapidAPI Creator Profile**: https://rapidapi.com/user/MateiDeSaintLeger
 
+
+![Kai Micro-APIs Zero-Chromium OG Card Preview](https://raw.githubusercontent.com/Mateidslx/og-image-generator-no-chromium/main/assets/card-obsidian-dev.png)
+
 ## All 18 Live RapidAPI Hub Suites (`*.p.rapidapi.com`)
 
 | # | API Listing | Key Endpoints | RapidAPI Host |
@@ -80,6 +83,7 @@ Run `examples/mcp/kai_rapidapi_mcp_server.py` over stdio (`RAPIDAPI_KEY=... pyth
 
 ## Ecosystem & Benchmarks
 
+- **TensorBlock MCP Index**: [MCP AI Guardrails Server](https://www.tensorblock.co/mcp/servers/github-mateidslx-mcp-ai-guardrails-server-5d64baa4)
 - **Official MCP Registry**: `io.github.Mateidslx/mcp-ai-guardrails-server` ([Registry API](https://registry.modelcontextprotocol.io/v0/servers?search=mcp-ai-guardrails-server))
 - **Glama Listing (rated B)**: [Inspect & test tools online](https://glama.ai/mcp/servers/Mateidslx/mcp-ai-guardrails-server)
 - **Live Benchmarks (111 ms Zero-Chromium OG + 9 MCP Guardrails)**: [Read on DEV.to](https://dev.to/mateidslx/how-i-built-a-zero-chromium-dynamic-og-image-api-111-ms-9-deterministic-mcp-guardrails-for-ai-3o05)
