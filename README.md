@@ -2,7 +2,7 @@
 
 Runnable **Python**, **Node.js**, **cURL**, **n8n**, and **Model Context Protocol (MCP)** starters for all **18 public Kai micro-APIs on RapidAPI**. Zero external LLM hallucinations, `<75ms` on Cloudflare Edge endpoints, strict JSON schemas, and free tiers on every suite.
 
-- **Live Developer Portal**: https://kai-docs.kai-apis.workers.dev
+- **Live Developer Portal**: https://studio.mateidslx.dev
 - **RapidAPI Creator Profile**: https://rapidapi.com/user/MateiDeSaintLeger
 
 
@@ -87,7 +87,7 @@ Run `examples/mcp/kai_rapidapi_mcp_server.py` over stdio (`RAPIDAPI_KEY=... pyth
 - **Official MCP Registry**: `io.github.Mateidslx/mcp-ai-guardrails-server` ([Registry API](https://registry.modelcontextprotocol.io/v0/servers?search=mcp-ai-guardrails-server))
 - **Glama Listing (rated B)**: [Inspect & test tools online](https://glama.ai/mcp/servers/Mateidslx/mcp-ai-guardrails-server)
 - **Live Benchmarks (111 ms Zero-Chromium OG + 9 MCP Guardrails)**: [Read on DEV.to](https://dev.to/mateidslx/how-i-built-a-zero-chromium-dynamic-og-image-api-111-ms-9-deterministic-mcp-guardrails-for-ai-3o05)
-- **All 18 APIs (Free Tiers on RapidAPI)**: [Developer Portal](https://kai-docs.kai-apis.workers.dev) · [Interactive Catalog](https://mateidslx.github.io/kai-apis-starters/)
+- **All 18 APIs (Free Tiers on RapidAPI)**: [Developer Portal](https://studio.mateidslx.dev) · [Interactive Catalog](https://mateidslx.github.io/kai-apis-starters/)
 
 ## License
 
